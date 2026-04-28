@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+out/
+*.mp4
+*.webm
+!examples/*.mp4
+!examples/*.webm
